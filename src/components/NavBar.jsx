@@ -44,6 +44,7 @@ const Navbar = ({ onSelectCategory }) => {
             setShowResults(true);
             try {
                 const res = await API.get(`/products/search?keyword=${value}`);
+                console.log(res.data);
                 setResults(res.data);
             } catch (err) {
                 console.error(err);
